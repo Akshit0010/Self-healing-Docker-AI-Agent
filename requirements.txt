@@ -1,0 +1,11 @@
+# Temporal.io SDK for Python
+temporalio>=1.5.0
+
+# Docker SDK for Python
+docker>=7.0.0
+
+# Async support
+asyncio>=3.4.3
+
+# Logging and utilities
+python-dotenv>=1.0.0
